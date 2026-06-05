@@ -1,0 +1,263 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'index.css' %}">
+
+</head>
+<body>
+     <div class="section-1">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#"><img src="{% static 'images/logo-removebg-preview.png' %}" alt="" width="110px"></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse"  id="navbarNavAltMarkup">
+            <div class="navbar-nav fw-semibold fs-6">
+              <ul>
+             <li> <a class="nav-link active" aria-current="page" href="#">Home</a></li>
+             <li> <a class="nav-link active" href="#">About</a></li>
+             <li> <a class="nav-link active" href="#">Services</a></li>
+             <li><a class="nav-link active" href="#">Portfolio</a></li>
+             <li><a class="nav-link active" href="#">Page</a></li>
+             <li><a class="nav-link active" href="#">Contact</a></li>
+              <button class="btn" type="button"><p>Get Free Consultent</p></button>
+            </ul>
+            </div>
+          </div>
+        </div>
+      </nav>
+<div class="section-2"
+     style="background-image:url('/static/images/bg-1-1.png');
+            background-size:cover;
+            background-position:center;
+            background-repeat:no-repeat;">
+      <div class="sec-2">
+      <p class="p1">GET EVERY SINGLE SOLUTIONS. </p>
+      <h1 class="title">I'M DESIGNER AASHU CHAHAR</h1>
+      <P class="p2">Web designing is the process of planning, conceptualizing, and implementing the plan for designing a website in a way that is functional and offers a good user experience. User experience is central to the web designing process.</P>
+      <button class=" b1"><span>Learn more</span></button>
+      <button class="b2 "><span>Hire me</span></button>
+      <img class="q1" src="{% static 'images/photo.png' %}" alt="" width="900px">
+    </div>
+    </div>
+    <div class="section-3">
+      <div class="sec3-1">
+        <h2 class="t2">Designing With Passion While Exploring The World.</h2>
+        <p class="p2">Consectetur adipiscing elit, sed do eiusmod tempor ididunt ut labore et dolore magna aliqua. Quis ipsum suspendisces gravida. Risus commodo viverra sebfd dho eiusmod tempor maecenas accumsan lacus.</p>
+        <P class="p2">Consectetur adipiscing elit, sed do eiusmod tempor ididunt ut labore et dolore magna aliqua.</P>
+      </div>
+      <div class="sec3-2">
+        <h1>Any Type Of Query& Discussion.</h1>
+        <p class="p3 fs-4 fw-medium">Late talk with me </p>
+        <p class="a3">hire@colorlib.com</p>
+      </div>
+    </div>
+    <div class="section-4">
+      <h1 class="t3">What Services you will Get from me!</h1>
+      <div class="sec4-1">
+        <div class="sec4">
+        <img class="pic1" src="{% static 'images/p1.png' %}" alt="" width="150px">
+        <h2 class="t4">UI/UX Design</h2>
+        <p class="p4">Free resource that will help nderstand thecv designc process and improve theroi nderstand the design process andisei impro are of vquality.</p>
+      </div>
+    </div>
+    <div class="sec4-2">
+      <div class="sec4">
+      <img class="pic1" src="{% static 'images/p2.png' %}" alt="" width="150px">
+      <h2 class="t4"> Digital Marketing</h2>
+      <p class="p4">Free resource that will help nderstand thecv designc process and improve theroi nderstand the design process andisei impro are of vquality.</p>
+    </div>
+  </div>
+  <div class="sec4-3">
+    <div class="sec4">
+    <img class="pic1" src="{% static 'images/p3.png' %}" alt="" width="150px">
+    <h2 class="t4">Website Design</h2>
+    <p class="p4">Free resource that will help nderstand thecv designc process and improve theroi nderstand the design process andisei impro are of vquality.</p>
+  </div>
+</div>
+    </div>
+    <div class="section-5">
+      <h1 class="t5">What Services you will Get from me!</h1>
+      <div class="sec5-1">
+        <ul class="nav " >
+          <li class="nav-item">
+            <a class="nav-link active" href="#change1" onclick="show1()">All</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="#change2" onclick="show2()">Branding</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="#">Logo</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="#">UI/UX</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="#">Web Design</a>
+          </li>
+        </ul>
+      </div>
+      <div class="sec-f1" id="change1">
+        <div class="s1">
+        <img src="{% static 'images/services1.png' %}" alt="" width="830px">
+        </div>
+        <div class="s2">
+        <img src="{% static 'images/services2.png' %}" alt="" width="400px">
+      </div>
+        <div class="s3">
+        <img src="{% static 'images/services3.png' %}" alt="" width="400px">
+      </div>
+      <div class="s4">
+        <img src="{% static 'images/services4.png' %}" alt="" width="400px">
+      </div>
+      <div class="s5">
+        <img src="{% static 'images/services5.png' %}" alt="" width="400px">
+      </div>
+      <div class="s6">
+        <img src="{% static 'images/services6.png' %}" alt="" width="400px">
+      </div>
+      </div>
+      <!-- <div class="sec-f2" id="change2">
+        <div class="s1">
+        <img src="services6.png" alt="" width="830px">
+        </div>
+        <div class="s2">
+        <img src="services2.png" alt="" width="400px">
+      </div>
+        <div class="s3">
+        <img src="services3.png" alt="" width="400px">
+      </div>
+      <div class="s4">
+        <img src="services4.png" alt="" width="400px">
+      </div>
+      <div class="s5">
+        <img src="services5.png" alt="" width="400px">
+      </div>
+      <div class="s6">
+        <img src="services1.png" alt="" width="400px">
+      </div>
+      </div>
+
+      <script>
+        function show1(){
+          document.getElementById("change1").
+        }
+        function show2(){
+          document.getElementById("change2").
+        } -->
+
+       <div class="section-6"
+            style="background-image:url('/static/images/section_bg02.jpeg');
+            background-size:cover;
+            background-position:center;
+            background-repeat:no-repeat;">
+          <div class="s-6">
+          <h1 class="t5">Dont worry for contact i`m available</h1>
+        </div>
+          <div class="b4">
+          <button class="b1"><span>Contact Me Now</span></button>
+        </div>
+        </div>
+        <div class="section-7">
+          <h1 class="t5">Some Possitive Feedback That Encourage Us </h1>
+          <div class="sec7-1">
+            <div class="b7-1">
+            <img src="{% static 'images/blog1.png' %}" alt="" >
+            <div class="b7-1-1">
+            <h5>Bradley Erickson</h5>
+            <p class="fs-6">UI/UX Designer</p>
+            </div>
+            <p class="p4">Consectetur adipiscing elit , seddosdoe eiusmod tempor incididunt utore etstes dolore magna aliqua. Ut imminim restai veniam,quis nostrud. </p>
+            </div>
+          </div>
+          <div class="sec7-2">
+            <div class="b7-1">
+            <img src="{% static 'images/blog2.png' %}" alt="" >
+            <div class="b7-1-1">
+            <h5>Bradley Erickson</h5>
+            <p class="fs-6">UI/UX Designer</p>
+            </div>
+            <p class="p4">Consectetur adipiscing elit , seddosdoe eiusmod tempor incididunt utore etstes dolore magna aliqua. Ut imminim restai veniam,quis nostrud. </p>
+            </div>
+          </div>
+          <div class="sec7-3">
+            <div class="b7-1">
+            <img src="{% static 'images/blog3.png' %}" alt="" >
+            <div class="b7-1-1">
+            <h5>Bradley Erickson</h5>
+            <p class="fs-6">UI/UX Designer</p>
+            </div>
+            <p class="p4">Consectetur adipiscing elit , seddosdoe eiusmod tempor incididunt utore etstes dolore magna aliqua. Ut imminim restai veniam,quis nostrud. </p>
+            </div>
+          </div>
+        </div>
+        <div class="section-8">
+          <div class="sec8-1">
+            <img src="{% static 'images/brand1.png' %}" alt="" width="175px">
+          </div>
+          <div class="sec8-2">
+            <img src="{% static 'images/brand2.png' %}" alt="" width="175px">
+          </div>
+           <div class="sec8-3">
+            <img src="{% static 'images/brand3.png' %}" alt="" width="175px">
+          </div>
+          <div class="sec8-4"> 
+            <img src="{% static 'images/brand4.png' %}" alt="" width="175px">
+          </div>
+        </div>
+       <div class="section-9"
+            style="background-image:url('/static/images/section_bg04.jpeg');
+            background-size:cover;
+            background-position:center;
+            background-repeat:no-repeat;">
+          <div class="sec9-1">
+            <h1 class="t5">If Not Now, When? Let’s Work Together!</h1>
+            <p class="p4">Consectetur adipiscing elit, sed do eiusmod tempor ididunt ut labore et dolore magna aliqua. Quis ipsum suspendisces gravida. Risus commodo viverra.</p>
+            <img src="{% static 'images/sin.png' %}" alt="">
+          </div>
+          <div class="sec9-2">
+            <form action="" onsubmit="return form()" name="">
+            <div class="mb-3">
+              <input type="text" class="form-control form-control-lg" id="name" value="" placeholder="Full Name"><span id="error"></span>
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control form-control-lg" id="email" value=""  placeholder="Email Address"><span id="error2"></span>
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control form-control-lg" id="address" value="" rows="5" placeholder="Your Message"></textarea><span id="error3"></span>
+            </div>
+              <button class="btn b5" > <p>Send Message</p></button>
+            </form>
+          </div>
+        </div>
+        <div class="section-10">
+          <div class="sec10-1">
+          <img src="{% static 'images/logo2-removebg-preview.png' %}" alt=" " width="200px">
+          <h1 class="t10">hireme@portfolio.com</h1>
+          <p class="p10">221B Baker Street, Post office Box 353 Park Road, USA - 215431</p>
+        </div>
+        <p class="p10-1">Copyright ©2025 All rights reserved | This template is made with <i class="fa-solid fa-heart f10"></i>
+          by <a href="">Colorlib</a></p>
+        <div class="sec10-2">
+        <p>Stay Connected</p>
+        <div class="s10-2">
+       <i class="fa-brands fa-twitter icon"></i>
+       <i class="fa-brands fa-facebook-f icon"></i>
+       <i class="fa-solid fa-globe icon"></i>
+       <i class="fa-brands fa-instagram icon"></i>
+        </div>
+      </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
